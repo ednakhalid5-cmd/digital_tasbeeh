@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "741483067412",
+    "project_id": "digital-tasbeeh-f4876",
+    "storage_bucket": "digital-tasbeeh-f4876.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741483067412:android:9405e6970ac6f924f2cf01",
+        "android_client_info": {
+          "package_name": "com.example.digital_tasbeeh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9a8EPSFIev2saWLPJm2nXxr1vHagUD7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741483067412:android:30d0ef90975bb553f2cf01",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9a8EPSFIev2saWLPJm2nXxr1vHagUD7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
